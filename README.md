@@ -68,7 +68,11 @@ J'écris pour les entreprises et les médias Bitcoin : documentation, articles 
 info@pandul.fr
 ```
 
-Lightning : `sats@pandul.fr`
+Lightning :
+
+```
+sats@pandul.fr
+```
 
 Clé minisign, pour vérifier mes signatures :
 
