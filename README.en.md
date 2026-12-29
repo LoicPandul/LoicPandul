@@ -68,7 +68,11 @@ Email me: **[info@pandul.fr](mailto:info@pandul.fr)** · [pandul.fr](https://www
 info@pandul.fr
 ```
 
-Lightning: `sats@pandul.fr`
+Lightning:
+
+```
+sats@pandul.fr
+```
 
 Minisign key, to verify my signatures:
 
